@@ -4,7 +4,7 @@ The purpose of the Command Tester board is to allow a user to send commands to v
 
 The tester can be powered with a 7-36V input to the onboard Pololu D24V50F5 regulator which will give a constant 5V output at 5A to power the connected devices over the Serial or I2C bus.  There is also a +5V output header to power additional devices if needed.  Alternately, this header can be used to feed a regulated 5V input to the board if the user does not wish to install the Pololu regulator.
 
-The Command Tester supports sending commands via I2C as well as Serial at the same time.  Under normal usage, the command tester does not need to receive I2C commands, however there is receive code in the basic sketch, so it is possible to send I2C commands the tester if the user wishes it.  See the Code section below for more information on this.
+The Command Tester supports sending commands via I2C as well as Serial.  Under normal usage, the command tester does not need to receive I2C commands, however there is receive code in the basic sketch, so it is possible to send I2C commands to the tester if the user wishes it.  See the Code section below for more information on this. At this time, the tester does not receive Serial commands. 
 
 # Board Versions
 There are currently 3 versions of the Command Tester board.  The differences between the boards are:
@@ -19,7 +19,7 @@ There are currently 3 versions of the Command Tester board.  The differences bet
 # Arduino Pin Connections
 The Arduino Pins are assigned as follows:
 * TX0		Serial Transmit
-* RX0		Serial Receive
+* RXI		Serial Receive
 * D2		Command 1
 * D3		Command 2
 * D4		Command 3
@@ -31,7 +31,7 @@ The Arduino Pins are assigned as follows:
 * D10		Command 9
 * D11		Command 10
 * D12		Command 11
-* D13		On Board LED
+* D13		Pro Mini On Board LED
 * A0/D14	Command 12
 * A1/D15	Command 13
 * A2/D16	Command 14
@@ -54,7 +54,7 @@ There are several user configurable settings in the config header:
 * Debug Toggle (turns on/off debug messages, on by default)
 * I2C Receive Mode (see below for more on this)
 
-The default behavior of the Command Tester is as the I2C bus master and does not need to receive I2C commands; however, the receive code is included in case a scenario arises where it is needed.  The receive command function is different depending on what device is sending the I2C commands. For example, the Stealth Controller sends integer I2C commands only, but the Marcduino sends commands as character strings.  To deal with this, I have included the SIMPLE_I2C switch to determine the I2C Receive Mode.  If the device sending the commands to the tester is something like the Stealth Controller, then turn on Simple receive by uncommenting this line in the config header.  If it is something like the Marcduino, then use the complex receive.  A general rule of thumb to help you determine which to use is how you enter the commands in the sketch that is sending them.  If you must put the command in quotes (e.g. “10\r”), then use complex.  If you do not use quotes (e.g. 10), use simple.  The default setting is complex). 
+The default behavior of the Command Tester is as the I2C bus master and does not need to receive I2C commands; however, the receive code is included in case a scenario arises where it is needed.  The receive command function is different depending on what device is sending the I2C commands. For example, the Stealth Controller sends integer I2C commands only, but the Marcduino sends commands as character strings.  To deal with this, a software switch called SIMPLE_I2C is included to determine the I2C Receive Mode.  If the device sending the commands to the tester is something like the Stealth Controller, then turn on Simple receive by uncommenting this line in the config header.  If it is something like the Marcduino, then use the complex receive.  A general rule of thumb to help you determine which to use is how you enter the commands in the sketch that is sending them.  If you must put the command in quotes (e.g. “10\r”), then use complex.  If you do not use quotes (e.g. 10), use simple.  The default setting is complex. 
 
 Warning:  If you do find a need for the tester to receive commands, you may need to do additional coding to accomplish what you need as neither mode will parse JAWALITE commands (both simple and complex modes only handle numerical commands).
 
