@@ -59,7 +59,7 @@ The default behavior of the Command Tester is as the I2C bus master and does not
 Warning:  If you do find a need for the tester to receive commands, you may need to do additional coding to accomplish what you need as neither mode will parse JAWALITE commands (both simple and complex modes only handle numerical commands).
 
 Bill of Materials
-* 1x Arduino Pro Mini
+* 1x Arduino Pro Mini 5V, 16 MHz
 * 1x Pololu D24V50F5 5v, 5A Step-Down Regulator (https://www.pololu.com/product/2851)
 * Various Male and Female Pin Headers
 * 14x Momentary Tactile Button Switch (Digikey Part Number 1528-367-ND, https://www.digikey.com/products/en?mpart=367&v=1528)
