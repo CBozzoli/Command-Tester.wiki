@@ -13,7 +13,9 @@ There are currently 3 versions of the Command Tester board.  The differences bet
 * Other than the above, the boards are functionally equivalent.
 
 <a href="https://imgur.com/iWkDbY0"><img src="https://i.imgur.com/iWkDbY0m.jpg" title="source: imgur.com" /></a>
+
 <a href="https://imgur.com/MKTgAyh"><img src="https://i.imgur.com/MKTgAyhm.jpg" title="source: imgur.com" /></a>
+
 <a href="https://imgur.com/rqP0Sec"><img src="https://i.imgur.com/rqP0Secm.jpg" title="source: imgur.com" /></a>
  
 # Arduino Pin Connections
@@ -69,4 +71,5 @@ Bill of Materials
 * 1x 6-pin, 2.54mm Pitch, Self-Latching Switch (I don’t have a part number for these, but the pin layout is below.  I purchased them from Amazon.com in a variety pack and used the 8x8mm ones.  If you buy these, you should probably test the switch before soldering it on to make sure the pin configuration is correct.  The 3rd picture shows proper orientation on the board. https://www.amazon.com/gp/product/B07J4ZCWNX/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1).
 
 <a href="https://imgur.com/PqUy9gW"><img src="https://i.imgur.com/PqUy9gWm.jpg" title="source: imgur.com" /></a>
-<a href="https://imgur.com/dcQO8H5"><img src="https://i.imgur.com/dcQO8H5m.jpg" title="source: imgur.com" /></a>
+
+<a href="https://imgur.com/dcQO8H5"><img src="https://i.imgur.com/dcQO8H5t.jpg" title="source: imgur.com" /></a>
