@@ -12,7 +12,7 @@ There are currently 3 versions of the Command Tester board.  The differences bet
 * The location of the Shift Switch and LED is different on each version of the board.
 * Other than the above, the boards are functionally equivalent.
 
-<a href="https://imgur.com/XcsKokk"><img src="https://i.imgur.com/XcsKokk.jpg" title="source: imgur.com" /></a>
+<a href="https://imgur.com/iWkDbY0"><img src="https://i.imgur.com/iWkDbY0l.jpg" title="source: imgur.com" /></a>
 <a href="https://imgur.com/MKTgAyh"><img src="https://i.imgur.com/MKTgAyh.jpg" title="source: imgur.com" /></a>
 <a href="https://imgur.com/rqP0Sec"><img src="https://i.imgur.com/rqP0Sec.jpg" title="source: imgur.com" /></a>
  
