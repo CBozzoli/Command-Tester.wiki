@@ -20,21 +20,21 @@ There are currently 3 versions of the Command Tester board.  The differences bet
 The Arduino Pins are assigned as follows:
 * TX0		Serial Transmit
 * RXI		Serial Receive
-* D2		Command 1
-* D3		Command 2
-* D4		Command 3
-* D5		Command 4
-* D6		Command 5
-* D7		Command 6
-* D8		Command 7
-* D9		Command 8
-* D10		Command 9
-* D11		Command 10
-* D12		Command 11
+* D2		Command 1/15
+* D3		Command 2/16
+* D4		Command 3/17
+* D5		Command 4/18
+* D6		Command 5/19
+* D7		Command 6/20
+* D8		Command 7/21
+* D9		Command 8/22
+* D10		Command 9/23
+* D11		Command 10/24
+* D12		Command 11/25
 * D13		Pro Mini On Board LED
-* A0/D14	Command 12
-* A1/D15	Command 13
-* A2/D16	Command 14
+* A0/D14	Command 12/26
+* A1/D15	Command 13/27
+* A2/D16	Command 14/28
 * A3/D17	Shift
 * A4/D18	SDA (I2C)
 * A5/D19	SCL (I2C)		
