@@ -44,6 +44,12 @@ The current version of the Command Tester code is located on GitHub (https://git
 * Command_Tester_Skeleton_1.1.ino (the main sketch)
 * config.h (header file that includes configuration settings)
 
+You will need the following libraries installed:
+* Improved Button Library (https://github.com/AndrewMascolo/ButtonV2)
+* LiquidCrystal_I2C (https://github.com/johnrickman/LiquidCrystal_I2C)
+
+See the Adafruit tutorial for more info on Libraries and how to install them (https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use).
+
 The sketch is distributed as a “skeleton” to allow users to insert the commands needed for the devices they are testing.  This is done by typing the commands into the arrays on the config.h tab.  Notes on how to do this are in the sketch.
 
 There are several user configurable settings in the config header:
@@ -58,7 +64,7 @@ The default behavior of the Command Tester is as the I2C bus master and does not
 
 Warning:  If you do find a need for the tester to receive commands, you may need to do additional coding to accomplish what you need as neither mode will parse JAWALITE commands (both simple and complex modes only handle numerical commands).
 
-Bill of Materials
+# Bill of Materials
 * 1x Arduino Pro Mini 5V, 16 MHz
 * 1x Pololu D24V50F5 5v, 5A Step-Down Regulator (https://www.pololu.com/product/2851)
 * Various Male and Female Pin Headers
