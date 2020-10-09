@@ -10,7 +10,7 @@ The Command Tester supports sending commands via I2C as well as Serial.  Under n
 There are currently 3 versions of the Command Tester board.  The differences between the boards are:
 * v1 board has 15 command buttons, while v1.1 and v1.2 have 14.  The reason for this is because Digital pin 13 is connected to the LED on the Arduino Pro Mini and should not be used as an input, therefore it was removed in the later versions.  If you are using a v1 board, you should skip the CMD 12 button when assembling (this means that CMD 13- 15 are actually CMD 12-14).  The code already takes this into account.
 * The location of the Shift Switch and LED is different on each version of the board.
-* Other than the above, the boards are functionally equivalent.
+* Other than the above, and changes to the silk screen on v1.2, the boards are functionally equivalent.
 
 <a href="https://imgur.com/iWkDbY0"><img src="https://i.imgur.com/iWkDbY0t.jpg" title="source: imgur.com" /></a>
 <a href="https://imgur.com/MKTgAyh"><img src="https://i.imgur.com/MKTgAyht.jpg" title="source: imgur.com" /></a>
