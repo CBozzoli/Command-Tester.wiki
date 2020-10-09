@@ -56,7 +56,7 @@ There are several user configurable settings in the config header:
 * Commands
 * BAUD Rate (Default is 2400 for Teeces compatibility, 9600 and 57600 are also available for JEDI and Stealth compatibility)
 * I2C Address of the Tester (default is 0)
-* I2C Addresses for receive devices
+* I2C Addresses for receive device
 * Debug Toggle (turns on/off debug messages, on by default)
 * I2C Receive Mode (see below for more on this)
 
