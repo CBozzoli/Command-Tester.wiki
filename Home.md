@@ -14,7 +14,7 @@ There are currently 3 versions of the Command Tester board.  The differences bet
 
 <a href="https://imgur.com/iWkDbY0"><img src="https://i.imgur.com/iWkDbY0t.jpg" title="source: imgur.com" /></a>
 <a href="https://imgur.com/MKTgAyh"><img src="https://i.imgur.com/MKTgAyht.jpg" title="source: imgur.com" /></a>
-<a href="https://imgur.com/z5ksGWK"><img src="https://i.imgur.com/z5ksGWK.jpg" title="source: imgur.com" /></a>
+<a href="https://imgur.com/z5ksGWK"><img src="https://i.imgur.com/z5ksGWKt.jpg" title="source: imgur.com" /></a>
  
 # Arduino Pin Connections
 The Arduino Pins are assigned as follows:
