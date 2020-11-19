@@ -1,12 +1,12 @@
-Welcome to the Command-Tester wiki!
-# Overview
+# SacAstromech Command Tester
+## Overview
 The purpose of the Command Tester board is to allow a user to send commands to various devices for testing purposes without having to install those devices into an existing system first.  This makes benchtop testing much easier.
 
 The tester can be powered with a 7-36V input to the onboard Pololu D24V50F5 regulator which will give a constant 5V output at 5A to power the connected devices over the Serial or I2C bus.  There is also a +5V output header to power additional devices if needed.  Alternately, this header can be used to feed a regulated 5V input to the board if the user does not wish to install the Pololu regulator.
 
 The Command Tester supports sending commands via I2C as well as Serial.  Under normal usage, the command tester does not need to receive I2C commands, however there is receive code in the basic sketch, so it is possible to send I2C commands to the tester if the user wishes it.  See the Code section below for more information on this. At this time, the tester does not receive Serial commands. 
 
-# Board Versions
+## Board Versions
 There are currently 3 versions of the Command Tester board.  The differences between the boards are:
 * v1 board has 15 command buttons, while v1.1 and v1.2 have 14.  The reason for this is because Digital pin 13 is connected to the LED on the Arduino Pro Mini and should not be used as an input, therefore it was removed in the later versions.  If you are using a v1 board, you should skip the CMD 12 button when assembling (this means that CMD 13- 15 are actually CMD 12-14).  The code already takes this into account.
 * The location of the Shift Switch and LED is different on each version of the board.
@@ -16,7 +16,7 @@ There are currently 3 versions of the Command Tester board.  The differences bet
 <a href="https://imgur.com/MKTgAyh"><img src="https://i.imgur.com/MKTgAyht.jpg" title="source: imgur.com" /></a>
 <a href="https://imgur.com/z5ksGWK"><img src="https://i.imgur.com/z5ksGWKt.jpg" title="source: imgur.com" /></a>
  
-# Arduino Pin Connections
+## Arduino Pin Connections
 The Arduino Pins are assigned as follows:
 * TX0		Serial Transmit
 * RXI		Serial Receive
@@ -39,7 +39,7 @@ The Arduino Pins are assigned as follows:
 * A4/D18	SDA (I2C)
 * A5/D19	SCL (I2C)		
 
-# Code
+## Code
 The current version of the Command Tester code is located on GitHub (https://github.com/CBozzoli/Command-Tester/releases) and consists of two files that must be placed in the same directory:
 * Command_Tester_Skeleton_1.1.ino (the main sketch)
 * config.h (header file that includes configuration settings)
@@ -64,7 +64,7 @@ The default behavior of the Command Tester is as the I2C bus master and does not
 
 Warning:  If you do find a need for the tester to receive commands, you may need to do additional coding to accomplish what you need as neither mode will parse JAWALITE commands (both simple and complex modes only handle numerical commands).
 
-# Bill of Materials
+## Bill of Materials
 * 1x Arduino Pro Mini 5V, 16 MHz
 * 1x Pololu D24V50F5 5v, 5A Step-Down Regulator (https://www.pololu.com/product/2851)
 * Various Male and Female Pin Headers
